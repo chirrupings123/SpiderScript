@@ -1,0 +1,17 @@
+# Build output
+build/
+bin/
+*.o
+*.out
+*.exe
+spiderscript
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

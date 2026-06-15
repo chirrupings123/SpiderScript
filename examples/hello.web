@@ -1,0 +1,3 @@
+// hello.web — first Spider Script source file
+// With great power comes great syntax.
+sling "Hello, web-head!"
